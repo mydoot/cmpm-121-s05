@@ -1,40 +1,24 @@
-# Section 5 – Refactoring Code Smells in Practice
+### CMPM 121 - Section 5 Assignment
 
-This activity is designed to help you practice identifying code smells and applying refactoring patterns to a real codebase in CMPM 121, Game Development Patterns.
+## Code Refactoring Practice
 
-## Assignment Instructions
+## Code Smells
 
-For this assignment, your task is to **analyze and improve the code in `src/main.ts`**:
+# Divergent Change
 
-1. **Identify code smells**: Review the code and look for patterns that may cause maintenance issues, reduce readability, or introduce potential bugs.
-2. **Refactor**: Apply **refactoring patterns** as described in Fowler’s _Refactoring_ book to improve the code.
-3. **Document your work**: Once you have completed your refactoring:
-   - Rewrite this README.md
-   - List the **code smells** you identified
-   - Describe the **refactoring patterns** you applied and how they improved the code
+I noticed that updating the buttons when there is new functionality would require to modify every single button function in order to have everything work as expected.
 
-## Getting Started
+- Used **Extract Function** in order to consolidate butotn implementation into a single function for easy access.
 
-With Codespaces (or another environment supporting devcontainers):
+# Duplicated Code 
 
-1. Run `deno task dev` to start the development server
+The implementation for the buttons all contained the same code with minor differences repeated the same time
 
-Without Codespaces (local VS Code):
+- See **Divergent Change**. For specifics related to **Duplicated Code** , **Extract Function** helped remove the duplicated code and keeps the codebase clean
 
-1. Install the [Deno](https://docs.deno.com/runtime/getting_started/installation/) runtime.
-2. Install the Deno VS Code extension (must be done only after installing Deno runtime).
-3. Run `./setup-hooks.sh` to enable pre-commit quality checks
-4. Run `deno task dev` to start the development server
+# Mysterious Name
 
-The setup script configures Git hooks to automatically run formatting, linting, and type checking before commits.
+Many variable names were not clear in what they referenced to and what they are supposed to do 
 
-## Deployment
-
-This project is configured for automatic deployment to GitHub Pages using GitHub Actions.
-
-### Setup GitHub Pages Deployment
-
-1. Go to your repository's Settings → Pages
-2. Under "Source", select "GitHub Actions"
-3. The workflow will automatically deploy on pushes to the `main` branch
-4. Your site will be published at `https://<your-github-username>.github.io/<repository-name>/`
+- Used **Rename Variable**. Many of the original variable names were abstract names like `c`, and the button names were only two letters like `bI`. Renamed the variables to make it more clear on what they are and what they do.
+ 
