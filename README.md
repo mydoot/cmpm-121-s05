@@ -1,22 +1,22 @@
-### CMPM 121 - Section 5 Assignment
+# CMPM 121 - Section 5 Assignment
 
-## Code Refactoring Practice
+**Code Refactoring Practice**
 
-## Code Smells
+# Code Smells
 
-# Divergent Change
+### Divergent Change
 
 I noticed that updating the buttons when there is new functionality would require to modify every single button function in order to have everything work as expected.
 
 - Used **Extract Function** in order to consolidate butotn implementation into a single function for easy access.
 
-# Duplicated Code
+### Duplicated Code
 
 The implementation for the buttons all contained the same code with minor differences repeated the same time
 
 - See **Divergent Change**. For specifics related to **Duplicated Code** , **Extract Function** helped remove the duplicated code and keeps the codebase clean
 
-# Mysterious Name
+### Mysterious Name
 
 Many variable names were not clear in what they referenced to and what they are supposed to do
 
